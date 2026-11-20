@@ -12,7 +12,7 @@
 </p>
 
 <p align="center" style="color:#5b6b8c">
-I am a <b>Backend Software Engineer</b> and <b>Programming Technician</b> with extensive experience in designing, developing, and optimizing scalable systems using <b>Go</b>, <b>Kotlin</b>, and <b>TypeScript</b>. Currently working at <b>itti</b>, I specialize in building robust architectures, service integration, and efficient data persistence.
+I am a <b>Senior Software Engineer</b> and <b>Programming Technician</b> with extensive experience in designing, developing, and optimizing scalable systems using <b>Go</b>, <b>Kotlin</b>, and <b>TypeScript</b>. Currently working at <b>itti</b>, I specialize in building robust architectures, service integration, and efficient data persistence.
 </p>
 
 <p align="center">
