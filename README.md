@@ -29,7 +29,7 @@ My focus is on technical excellence, security, and writing clean, sustainable co
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,kotlin,ts" alt="Go, Kotlin, TypeScript" />
+  <img src="https://skillicons.dev/icons?i=go,kotlin,ts,js,python,rust" alt="Go, Kotlin, TypeScript, JavaScript, Python, Rust" />
 </p>
 
 <p align="center"><b>Backend Frameworks</b></p>
