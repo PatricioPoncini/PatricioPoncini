@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Patricio Poncini, Software Engineer"><style>
+.n{font:800 64px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d6e8}
+.r{font:500 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b6b8c;letter-spacing:6px}
+.t{font:500 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d6e8;opacity:0;animation:cyc 12s infinite}
+.t2{animation-delay:4s} .t3{animation-delay:8s}
+@keyframes cyc{0%{opacity:0}4%,29%{opacity:1}33%,100%{opacity:0}}
+.o{fill:none;stroke:#5b6b8c;stroke-width:1;opacity:.55}
+.s{transform-origin:830px 150px;animation:spin linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.c{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d6e8}
+@media (prefers-reduced-motion:reduce){.t1{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="g" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#1e2a44"/></linearGradient></defs><rect width="1000" height="300" rx="16" fill="url(#g)"/><text class="r" x="60" y="86">SOFTWARE ENGINEER</text><text class="n" x="56" y="160">Patricio Poncini</text><text class="t t1" x="60" y="220">&gt; Backend · Architecture · Full Stack</text><text class="t t2" x="60" y="220">&gt; From system design to production</text><text class="t t3" x="60" y="220">&gt; Building scalable, resilient systems</text><circle class="o" cx="830" cy="150" r="48"/><g class="s" style="animation-duration:14s;animation-direction:normal"><circle cx="878" cy="150" r="6" fill="#c9d6e8"/></g><circle class="o" cx="830" cy="150" r="84"/><g class="s" style="animation-duration:22s;animation-direction:reverse"><circle cx="914" cy="150" r="6" fill="#c9d6e8"/></g><circle class="o" cx="830" cy="150" r="120"/><g class="s" style="animation-duration:32s;animation-direction:normal"><circle cx="950" cy="150" r="6" fill="#c9d6e8"/></g><circle cx="830" cy="150" r="20" fill="#c9d6e8"/><text x="830" y="155" text-anchor="middle" style="font:700 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#0a0e1a">&lt;/&gt;</text></svg>
